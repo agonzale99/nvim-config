@@ -10,9 +10,13 @@ vim.opt.cursorline = true
 require("core.options")
 require("core.keymaps")
 require("core.autocmds")
+require("core.lsp")
 
 --Plugin manager
 require("config.lazy")
+
+-- LSP  configuration
+vim.lsp.enable("clangd")
 
 -- Line numbers
 vim.opt.number = true

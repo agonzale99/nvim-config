@@ -57,6 +57,26 @@ return {
             "<cmd>Telescope grep_string<CR>",
             desc = "Search word under cursor",
         },
-    },
+        {
+            "<leader>fs",
+            "<cmd>Telescope lsp_document_symbols<CR>",
+            desc = "Find document symbols",
+        },
+        {
+            "<leader>fS",
+            "<cmd>Telescope lsp_dynamic_workspace_symbols<CR>",
+            desc = "Find workspace symbols",
+        },
+        {
+            "<leader>fl",
+            "<cmd>Telescope lsp_references<CR>",
+            desc = "Find symbol references",
+        },
+        {
+            "<leader>fd",
+            "<cmd>Telescope diagnostics<CR>",
+            desc = "Find diagnostics",
+        },
+        },
 }
 
